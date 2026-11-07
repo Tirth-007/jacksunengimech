@@ -3,6 +3,7 @@ import Head from "next/head";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 import BusinessRelationshipWall from "../components/BusinessRelationshipWall";
+import SiteFooter from "../components/SiteFooter";
 
 const products = [
   { number: "01", name: "Fasteners", detail: "Hot-forged bolts, studs and nuts", type: "MECHANICAL" },
@@ -206,7 +207,7 @@ export default function Home() {
                 organisations.
               </p>
               <Link href="/about" className="text-link">
-                Discover JEC <span>↗</span>
+                Discover JE <span>↗</span>
               </Link>
             </div>
           </div>
@@ -220,7 +221,7 @@ export default function Home() {
             <div>
               <span>02</span>
               <h3>On-time delivery</h3>
-              <p>A core commitment in JEC&apos;s positioning.</p>
+              <p>A core commitment in JE&apos;s positioning.</p>
             </div>
             <div>
               <span>03</span>
@@ -319,7 +320,7 @@ export default function Home() {
                 <i className="pigment-fleck fleck-23" />
                 <i className="pigment-fleck fleck-24" />
               </div>
-              <span className="devilbiss-de">DE</span>
+              <span className="devilbiss-de">DB</span>
             </div>
             {/* <div className="feature-circle"> */}
             {/* <span>DE</span> */}
@@ -346,7 +347,7 @@ export default function Home() {
               <span>the difference.</span>
             </h2>
             <p>
-              JEC&apos;s offering extends across industrial products and
+              JE&apos;s offering extends across industrial products and
               specialised equipment. Its portfolio includes industrial
               painting and coating equipment, with JEC identified in its
               company material as an authorised DeVilbiss dealer.
@@ -444,7 +445,7 @@ export default function Home() {
           <div className="quote-bottom">
             <p>
               Tell us what you&apos;re sourcing. Share the product,
-              specification or requirement with the JEC team.
+              specification or requirement with the JE team.
             </p>
             <Link href="/quote" className="button-light">
               Start your enquiry <span>↗</span>
@@ -452,43 +453,7 @@ export default function Home() {
           </div>
         </section>
 
-        <footer className="site-footer" id="contact">
-          <Link href="/" className="brand footer-brand">
-            <span className="brand-symbol">J<span>E</span></span>
-            <span className="brand-copy">
-              JACKSUN
-              <br />
-              ENGIMECH
-            </span>
-          </Link>
-
-          <div className="footer-tagline">
-            ONE-STOP SOLUTION
-            <br />
-            UNDER ONE ROOF.
-          </div>
-
-          <div className="footer-contact">
-            <span>START A CONVERSATION</span>
-            <a href="tel:+917383349795">+91 73833 49795</a>
-            <a href="mailto:jacksunengimech@gmail.com">
-              jacksunengimech@gmail.com
-            </a>
-            <a
-              href="https://www.instagram.com/jacksunengimech/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Instagram ↗
-            </a>
-          </div>
-
-          <div className="footer-bottom">
-            <span>© JACKSUN ENGIMECH</span>
-            <span>ENGINEERING · SURVEYING · SOLUTIONS</span>
-            <Link href="/contact">Contact ↗</Link>
-          </div>
-        </footer>
+        <SiteFooter/>
       </main>
     </>
   );
