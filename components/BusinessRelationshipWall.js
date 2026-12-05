@@ -56,14 +56,14 @@ export default function BusinessRelationshipWall() {
         <section className={styles.section} id="clients" aria-labelledby="relationship-wall-title">
             <div className={styles.topline}>
                 <span>03 / OUR BUSINESS RELATIONSHIPS</span>
-                <span>JEC · EST. 2020</span>
+                <span>JE · EST. 2020</span>
             </div>
 
             <header className={styles.heading}>
                 <p className={styles.eyebrow}>A NETWORK BUILT THROUGH INDUSTRY</p>
                 <h2 id="relationship-wall-title">A network of <em>trust.</em></h2>
                 <p className={styles.subheading}>BUILT THROUGH INDUSTRIAL PARTNERSHIPS.</p>
-                <p className={styles.intro}>Companies represented in JEC’s business profile, across industrial and engineering domains.</p>
+                <p className={styles.intro}>Companies represented in JE’s business profile, across industrial and engineering domains.</p>
             </header>
 
             <div className={styles.network} ref={wallRef}>
@@ -99,9 +99,9 @@ export default function BusinessRelationshipWall() {
 
                 <div className={styles.hub}>
                     <span className={styles.hubKicker}>INDUSTRIAL PARTNERSHIPS</span>
-                    <strong>JEC</strong>
+                    <strong>JE</strong>
                     <span className={styles.hubRule} />
-                    <span className={styles.hubName}>JACKSUN ENGIMECH TECH</span>
+                    <span className={styles.hubName}>JACKSUN ENGIMECH</span>
                     <span className={styles.hubFooter}>ENGINEERING<br />PARTNERSHIPS IN ACTION</span>
                 </div>
 

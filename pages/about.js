@@ -2,6 +2,7 @@
 import Head from "next/head";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
+import SiteFooter from "../components/SiteFooter";
 
 const values = [
   "Customer-Centric Approach",
@@ -247,46 +248,7 @@ export default function About() {
           </Link>
         </section>
 
-        <footer className="about-footer">
-          {/* <Link href="/" className="about-footer-brand">
-            <img src="/assets/logo-tight.png" alt="Jacksun Engimech" />
-          </Link> */}
-          <div className="brand" aria-label="Jacksun Engimech home">
-            <span className="brand-symbol">J<span>E</span></span>
-            <span className="brand-copy">
-              JACKSUN
-              <br />
-              ENGIMECH
-            </span>
-          </div>
-
-          <p>
-            ONE-STOP SOLUTION
-            <br />
-            UNDER ONE ROOF.
-          </p>
-
-          <div className="about-footer-contact">
-            <span>START A CONVERSATION</span>
-            <a href="tel:+917383349795">+91 73833 49795</a>
-            <a href="mailto:jacksunengimech@gmail.com">
-              jacksunengimech@gmail.com
-            </a>
-            <a
-              href="https://www.instagram.com/jacksunengimech/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Instagram ↗
-            </a>
-          </div>
-
-          <div className="about-footer-bottom">
-            <span>© JACKSUN ENGIMECH</span>
-            <span>ENGINEERING · SURVEYING · SOLUTIONS</span>
-            <Link href="/">Home ↗</Link>
-          </div>
-        </footer>
+        <SiteFooter/>
       </main>
     </>
   );

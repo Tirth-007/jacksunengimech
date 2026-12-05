@@ -1,6 +1,7 @@
 import Head from "next/head";
 import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
+import SiteFooter from "../../components/SiteFooter";
 
 const products = [
   {
@@ -318,52 +319,7 @@ export default function Products() {
           </div>
         </section>
 
-        <footer className="site-footer">
-          <Link
-            href="/"
-            className="brand footer-brand"
-            aria-label="Jacksun Engimech home"
-          >
-            <span className="brand-symbol">
-              J<span>E</span>
-            </span>
-
-            <span className="brand-copy">
-              JACKSUN
-              <br />
-              ENGIMECH
-            </span>
-          </Link>
-
-          <div className="footer-tagline">
-            ONE-STOP SOLUTION
-            <br />
-            UNDER ONE ROOF.
-          </div>
-
-          <div className="footer-contact">
-            <span>START A CONVERSATION</span>
-            <a href="tel:+917383349795">
-              +91 73833 49795
-            </a>
-            <a href="mailto:jacksunengimech@gmail.com">
-              jacksunengimech@gmail.com
-            </a>
-            <a
-              href="https://www.instagram.com/jacksunengimech/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Instagram ↗
-            </a>
-          </div>
-
-          <div className="footer-bottom">
-            <span>© JACKSUN ENGIMECH</span>
-            <span>ENGINEERING · SURVEYING · SOLUTIONS</span>
-            <Link href="/contact">Contact ↗</Link>
-          </div>
-        </footer>
+        <SiteFooter/>
       </main>
     </>
   );

@@ -37,7 +37,7 @@ export default function SiteHeader({ currentPage = "home" }) {
           className={currentPage === "about" ? "active" : ""}
           aria-current={currentPage === "about" ? "page" : undefined}
         >
-          About
+          About Us
         </Link>
 
         <Link
